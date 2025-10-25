@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+}
+
+.plus-btn {
+    background-color: #99989a;
+    color: black;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   background: #98bafe;
+  margin: 0;
+  padding: 0;
+}
+
+.title {
+    text-align: center;
+    margin: 40px 0;
+    color: #212020;
+}
+ 
+.board {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 20px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.column {
+  background: rgb(62, 62, 254);
+  border-radius: 10px;
+  width: 300px;
+  min-height: 400px;
+  padding: 15px;
+  box-shadow: 10px 10px 10px rgba(4, 3, 3, 0.1);
+}
+
+.column h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #171717;
+}
+
+.task {
+    background: #dbdbfa;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: grab;
+    transition: transform 0.2s ease;
+}
+
+
+task:active {
+    cursor: grabbing;
+    transform: scale(1.05);
+}
+
+.column.drag-over {
+    background: #797474;
+    border: 4px dashed black
+}
+
+.add-task-form {
+    margin-top: 8px;
+}
+
+.add-task-form input {
+    padding: 6px;
+    width: 70%;
+    border: 2px solid #212323;
+    border-radius: 4px;
+    margin-right: 4px;
+}
+
+.add-btn {
+  padding: 6px 10px;
+  border: none;
+  background: #969795;
+  color: rgb(5, 4, 4);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
